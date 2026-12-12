@@ -1,0 +1,4 @@
+matplotlib>=3.8
+pytest>=8
+# optional, only for scripts/export_ecologits.py
+# ecologits==0.12.0
